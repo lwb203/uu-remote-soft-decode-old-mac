@@ -1,0 +1,4 @@
+*.log
+apply-log.txt
+revert-log.txt
+*.bak-soft
